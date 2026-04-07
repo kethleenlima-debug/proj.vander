@@ -18,9 +18,16 @@ body {
 
 .caixaApp {
     background-color: rgb(83, 0, 76);
-    width: 480px; /*modificar*/
-    padding: 45px; /*modificar*/
-    border-radius: 45px;
+    width: 500px; 
+    padding: 50px; 
+    border-radius: 30px;
+    box-shadow:0 0 45px rgba(0, 0, 0, 9);
+}
+.caixa-interna{
+    display:flex;
+    align-items: center;/* centraliza verticalmente*/
+    gap:10px;/* espaço entre os botões*/
+    margin: 20px auto;
 }
 
 .texto {
@@ -41,7 +48,7 @@ body {
 .traducao {
     font-size: 18px; 
     color:#ca88bf ;
-    /*modificar*/
+   
 }
 
 .titulo-traducao {
@@ -49,4 +56,28 @@ body {
     font-size: 14px;
     margin-bottom: 10px;
     border-radius: 15px;
+}
+
+.idioma {
+    width:  100%;
+    border: nome;
+    padding: 10px;
+    background-color: aliceblue;
+    color: #ce73d1;
+    border-radius: 20px;
+    outline: nome;
+    cursor: pointer;
+}
+
+button {
+    border: nome;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: aliceblue;
+    cursor: pointer;
+    color:#ce73d1;
+}
+
+button:hover{
+    opacity: 0.9;
 }
